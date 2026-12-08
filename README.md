@@ -144,3 +144,6 @@ Thought-through, contributor-sized, no framework needed:
 6. `og:image` + manifest
 
 Open a PR with `Closes #<issue>` — small diffs merge fastest.
+
+---
+**Author & Keywords:** Arun Kumar (`aruninf`) · `arunandroid` · `androidarun` · `arun android` · `arundidauli` · `android arun` · `arun kumar`
