@@ -1,399 +1,246 @@
-// Curated Vault Items with Dual-Language support (en = English, hi = Hinglish)
+// Curated Vault Items (English)
 const CURATED_VAULT = [
     {
         id: 'vault-1',
         category: 'relationships',
-        title: {
-            en: 'Record the Stories of Your Parents & Elders',
-            hi: 'Parents aur Elders Ki Stories Record Karo'
-        },
-        description: {
-            en: 'Sit down with them, open a voice recorder, and ask 10 sweet questions about their childhood, love story, and life lessons.',
-            hi: 'Unke saath baithkar voice recorder chalao aur unke childhood, love story, aur life lessons ke baare me 10 sweet questions pucho.'
-        },
-        impact: {
-            en: 'Life-long family memories',
-            hi: 'Life-long family memories'
-        },
-        timeframe: {
-            en: '1 Weekend',
-            hi: '1 Weekend'
-        },
+        title: { en: 'Record the Stories of Your Parents & Elders' },
+        description: { en: 'Sit down with them, open a voice recorder, and ask 10 sweet questions about their childhood, love story, and life lessons.' },
+        impact: { en: 'Life-long family memories' },
+        timeframe: { en: '1 Weekend' },
         steps: {
             en: [
                 'Write down 5 best questions on paper (15 mins)',
                 'Fix a time to sit together over tea/coffee',
                 'Start a 30-minute voice recording on your phone',
                 'Securely backup the audio file to Google Drive'
-            ],
-            hi: [
-                'Paper par 5 best questions likho (15 mins)',
-                'Chai/Coffee ke saath baithne ka time fix karo',
-                'Phone me 30-minute voice recording start karo',
-                'Audio file ko Google Drive par securely backup karo'
             ]
         }
     },
     {
         id: 'vault-2',
         category: 'relationships',
-        title: {
-            en: 'Write a Sincere Thank You Letter to an Old Mentor',
-            hi: 'Purane Mentor/Teacher Ko Dil Se Thank You Letter Likho'
-        },
-        description: {
-            en: 'Write a letter to someone who changed your life years ago, telling them the positive impact they had on you.',
-            hi: 'Kuch saal pehle jisne aapki life badli thi, unhe ek sweet letter likhkar send karo aur batao ki unka aapki life par kya impact raha.'
-        },
-        impact: {
-            en: 'A deep relationship and true gratitude',
-            hi: 'Ek deep relationship aur true gratitude'
-        },
-        timeframe: {
-            en: '1 Hour',
-            hi: '1 Hour'
-        },
+        title: { en: 'Write a Sincere Thank You Letter to an Old Mentor' },
+        description: { en: 'Write a letter to someone who changed your life years ago, telling them the positive impact they had on you.' },
+        impact: { en: 'A deep relationship and true gratitude' },
+        timeframe: { en: '1 Hour' },
         steps: {
             en: [
                 'Open a blank page and write the first paragraph (15 mins)',
                 'List 3 specific things they did that changed your path',
                 'Search for their email or mailing address',
                 'Send the letter and put a smile on their face'
-            ],
-            hi: [
-                'Ek blank page open karo aur pehla paragraph likho (15 mins)',
-                'Unki 3 specific baatein likho jisse aapki life badli',
-                'Unka email ya address search karo',
-                'Letter send karo aur unke face par smile laao'
             ]
         }
     },
     {
         id: 'vault-3',
         category: 'creativity',
-        title: {
-            en: 'Record Your First Original Song or Poem',
-            hi: 'Apna Pehla Original Song / Poem Record Karo'
-        },
-        description: {
-            en: 'Compose a simple tune on a guitar, piano, or phone app, write a few verses, and share it with 3 friends.',
-            hi: 'Guitar, piano ya mobile app par ek simple tune banao, uspar lines write karo aur apne 3 friends ko sunao.'
-        },
-        impact: {
-            en: 'Unleash your inner creativity forever',
-            hi: 'Internal creativity ko hamesha ke liye free karo'
-        },
-        timeframe: {
-            en: '2 Weeks',
-            hi: '2 Weeks'
-        },
+        title: { en: 'Record Your First Original Song or Poem' },
+        description: { en: 'Compose a simple tune on a guitar, piano, or phone app, write a few verses, and share it with 3 friends.' },
+        impact: { en: 'Unleash your inner creativity forever' },
+        timeframe: { en: '2 Weeks' },
         steps: {
             en: [
                 'Hum a simple tune and record it on your phone (15 mins)',
                 'Write 2 verses and 1 chorus line',
                 'Record it using a voice memo app',
                 'Share it with a close friend'
-            ],
-            hi: [
-                'Ek simple tune gungunao ya phone me record karo (15 mins)',
-                '2 small verses aur 1 chorus line likho',
-                'Voice memo app me record karo',
-                'Apne close friend ko sunao'
             ]
         }
     },
     {
         id: 'vault-4',
         category: 'adventure',
-        title: {
-            en: 'Go on a Solo Camping or Nature Trip',
-            hi: 'Akele Camping / Nature Trip Par Jaao'
-        },
-        description: {
-            en: 'Spend 24 hours in nature away from your phone, watch the sunrise, and let your mind completely unplug.',
-            hi: 'Nature ke beech 24 hours phone se door rehkar bitao, subah ka sunrise dekho aur mind ko relax karo.'
-        },
-        impact: {
-            en: 'Mental clarity and a fresh perspective',
-            hi: 'Mind ki clarity aur fresh feeling'
-        },
-        timeframe: {
-            en: '1 Weekend',
-            hi: '1 Weekend'
-        },
+        title: { en: 'Go on a Solo Camping or Nature Trip' },
+        description: { en: 'Spend 24 hours in nature away from your phone, watch the sunrise, and let your mind completely unplug.' },
+        impact: { en: 'Mental clarity and a fresh perspective' },
+        timeframe: { en: '1 Weekend' },
         steps: {
             en: [
                 'Search for a peaceful camping site nearby (15 mins)',
                 'Pack essential gear and a water bottle',
                 'Spend one night without any mobile notifications',
                 'Write down your thoughts in a diary the next morning'
-            ],
-            hi: [
-                'Aaspas koi peaceful camping site search karo (15 mins)',
-                'Zaroori packing aur water bottle ready karo',
-                'Bina mobile notifications ke 1 night bitao',
-                'Subah diary me apne thoughts write karo'
             ]
         }
     },
     {
         id: 'vault-5',
         category: 'creativity',
-        title: {
-            en: 'Master Cooking 3 Restaurant-Style Dishes',
-            hi: '3 Restaurant-style Dishes Cook Karna Seekho'
-        },
-        description: {
-            en: 'Learn and perfect 3 signature dishes that you can cook with confidence for guests or family members.',
-            hi: '3 aisi amazing dishes master karo jinhe aap kisi bhi guest ya family member ke liye khushi se cook kar sako.'
-        },
-        impact: {
-            en: 'Self-reliance and hospitality confidence',
-            hi: 'Amazing cooking confidence'
-        },
-        timeframe: {
-            en: '3 Weeks',
-            hi: '3 Weeks'
-        },
+        title: { en: 'Master Cooking 3 Restaurant-Style Dishes' },
+        description: { en: 'Learn and perfect 3 signature dishes that you can cook with confidence for guests or family members.' },
+        impact: { en: 'Self-reliance and hospitality confidence' },
+        timeframe: { en: '3 Weeks' },
         steps: {
             en: [
                 'Select 3 recipes and make a grocery list (15 mins)',
                 'Buy fresh ingredients for the first recipe',
                 'Cook the first dish step-by-step',
                 'Serve it lovingly to your family members'
-            ],
-            hi: [
-                '3 recipes select karke grocery list banao (15 mins)',
-                'Pehli recipe ke taaza ingredients buy karo',
-                'Pehli dish step by step cook karo',
-                'Family members ko pyaar se serve karo'
             ]
         }
     },
     {
         id: 'vault-6',
         category: 'legacy',
-        title: {
-            en: 'Publish Your Own Digital Mini-Guide or Book',
-            hi: 'Apni Khud Ki Pocket Book / PDF Guide Banayein'
-        },
-        description: {
-            en: 'Compile your life lessons, specialized skills, or experiences into a beautiful 20-page PDF handbook.',
-            hi: 'Apni life learnings, experiences ya knowledge ko 20 pages ki ek beautiful PDF ya mini-book me compile karo.'
-        },
-        impact: {
-            en: 'A permanent document of your unique knowledge',
-            hi: 'Aapki knowledge ka ek permanent document'
-        },
-        timeframe: {
-            en: '1 Month',
-            hi: '1 Month'
-        },
+        title: { en: 'Publish Your Own Digital Mini-Guide or Book' },
+        description: { en: 'Compile your life lessons, specialized skills, or experiences into a beautiful 20-page PDF handbook.' },
+        impact: { en: 'A permanent document of your unique knowledge' },
+        timeframe: { en: '1 Month' },
         steps: {
             en: [
                 'Write down 5 main outline topics on paper (15 mins)',
                 'Write 300 words every morning for 7 days',
                 'Design a clean PDF in Canva or Google Docs',
                 'Share it with 10 friends and colleagues'
-            ],
-            hi: [
-                'Paper par 5 main topics ke name likho (15 mins)',
-                'Har morning 300 words write karo (7 days tak)',
-                'Canva ya Google Docs me beautiful PDF design karo',
-                '10 friends ke saath share karo'
             ]
         }
     },
     {
         id: 'vault-7',
         category: 'adventure',
-        title: {
-            en: 'Complete a 48-Hour Digital Detox',
-            hi: '48-Hours Ka Digital Detox'
-        },
-        description: {
-            en: 'Shut down your smartphone, laptop, and social media for 2 full days and experience absolute presence.',
-            hi: 'Smartphone, laptop aur social media ko 2 days ke liye off kardo aur true peace feel karo.'
-        },
-        impact: {
-            en: 'Dopamine reset and screen addiction relief',
-            hi: 'Dopamine reset aur screen addiction se relief'
-        },
-        timeframe: {
-            en: '1 Weekend',
-            hi: '1 Weekend'
-        },
+        title: { en: 'Complete a 48-Hour Digital Detox' },
+        description: { en: 'Shut down your smartphone, laptop, and social media for 2 full days and experience absolute presence.' },
+        impact: { en: 'Dopamine reset and screen addiction relief' },
+        timeframe: { en: '1 Weekend' },
         steps: {
             en: [
                 'Inform family how to reach you in emergencies (15 mins)',
                 'Lock your phone in a drawer',
                 'Read physical books, write, and walk in nature',
                 'Write about your experience in a paper journal'
-            ],
-            hi: [
-                'Family ko inform karo ki emergency me kaise contact karein (15 mins)',
-                'Phone ko drawer me lock kardo',
-                'Books read karo aur walk par jaao',
-                'Aapko kaisa feel hua diary me write karo'
             ]
         }
     },
     {
         id: 'vault-8',
         category: 'creativity',
-        title: {
-            en: 'Create a Canvas Painting for Your Room',
-            hi: 'Apne Room Ke Liye Canvas Painting Banao'
-        },
-        description: {
-            en: 'Buy a blank canvas and acrylic paints, and create a custom piece of art to hang on your wall.',
-            hi: 'Ek bada canvas aur acrylic colors buy karo, aur apne haath se ek beautiful painting banakar wall par decorate karo.'
-        },
-        impact: {
-            en: 'Daily joy of seeing your handmade art',
-            hi: 'Hand-made art ko daily dekhne ki khushi'
-        },
-        timeframe: {
-            en: '1 Weekend',
-            hi: '1 Weekend'
-        },
+        title: { en: 'Create a Canvas Painting for Your Room' },
+        description: { en: 'Buy a blank canvas and acrylic paints, and create a custom piece of art to hang on your wall.' },
+        impact: { en: 'Daily joy of seeing your handmade art' },
+        timeframe: { en: '1 Weekend' },
         steps: {
             en: [
                 'Order a canvas and acrylic paints online (15 mins)',
                 'Select color shades matching your room interior',
                 'Paint freely without judgment or fear of mistakes',
                 'Frame and hang it proudly on your wall'
-            ],
-            hi: [
-                'Online canvas aur paints order karo (15 mins)',
-                'Apne room colors ke match ka shade select karo',
-                'Bina kisi fear/hesitation ke paint karo',
-                'Deewar par frame karke hang karo'
             ]
         }
     }
 ];
 
-// Localization Dictionary
+// Localization Dictionary (English)
 const TRANSLATIONS = {
-    // Nav Tabs
-    tab_reality: { en: "My Time", hi: "Mera Time" },
-    tab_vault: { en: "Someday Vault", hi: "Someday Vault" },
-    tab_blueprint: { en: "Action Plans", hi: "Action Plans" },
-    tab_sprint: { en: "15-Min Sprint", hi: "15-Min Sprint" },
-    tab_weekly: { en: "Goals & Wins", hi: "Goals & Wins" },
-    tab_contract: { en: "Future Promise", hi: "Future Promise" },
-    tab_reality_mob: { en: "Time", hi: "Time" },
-    tab_vault_mob: { en: "Vault", hi: "Vault" },
-    tab_blueprint_mob: { en: "Plans", hi: "Plans" },
-    tab_sprint_mob: { en: "Sprint", hi: "Sprint" },
-    tab_weekly_mob: { en: "Wins", hi: "Wins" },
-    tab_contract_mob: { en: "Promise", hi: "Promise" },
-    
-    // Tab 1: Reality
-    hero_tag: { en: "Life Time Visualizer & Precision Calculator", hi: "Life Time Visualizer & Precision Calculator" },
-    hero_title: { en: "How Much Time Do You Have Left?", hi: "Aapka Kitna Time Baaki Hai?" },
-    hero_note: { en: "Life in weeks", hi: "Life in weeks" },
-    hero_desc: { en: "We all think we have plenty of time, which is why we put off our dearest dreams for ‘one day’. When you see your whole life in weeks, you realize how precious every single week is!", hi: "Hum sab sochte hain ki hamare paas bohot time hai, isliye hum apne sweet dreams “Ek Din Karenge” par chor dete hain. Jab aap apni full life ko weeks me dekhte hain, tab samajh aata hai ki har ek week kitna important hai!" },
-    control_title: { en: "Set Your Exact Timeline", hi: "Apni Exact Timeline Set Karo" },
-    control_birth: { en: "Birth Year & Month", hi: "Birth Year & Month" },
-    control_lifespan: { en: "Target Lifespan (Years)", hi: "Target Lifespan (Years)" },
-    control_parent_age: { en: "Parent Age", hi: "Parents Ki Age" },
-    control_visits: { en: "Visits Per Year", hi: "Year Me Kitni Baar Milte Ho?" },
-    stat_weeks_lived_lbl: { en: "Weeks Lived", hi: "Weeks Lived" },
-    stat_weeks_lived_desc: { en: "of your life complete", hi: "life complete" },
-    stat_weeks_left_lbl: { en: "Weeks Left", hi: "Weeks Left" },
-    stat_weeks_left_desc: { en: "Your golden opportunity", hi: "Aapki golden opportunity" },
-    stat_summers_left_lbl: { en: "Summer Weekends Left", hi: "Summer Weekends Left" },
-    stat_summers_left_desc: { en: "Remaining summer weekends", hi: "Remaining summer weekends" },
-    stat_parents_left_lbl: { en: "Days Left To Meet Parents", hi: "Parents Se Milne Ke Remaining Days" },
-    stat_parents_left_desc: { en: "Estimate milne ke moments", hi: "Estimate milne ke moments" },
-    grid_title: { en: "Your Life As A Grid Of Weeks", hi: "Aapki Life Ka Visual Grid Matrix" },
-    grid_subtitle: { en: "One row = 1 year (52 weeks). One small square = 1 week.", hi: "Har row = 1 Year (52 Weeks). Har small square = 1 Week." },
-    legend_lived: { en: "Lived", hi: "Beete hue" },
-    legend_logged: { en: "Logged event", hi: "Logged event" },
-    legend_this_week: { en: "This Week", hi: "Yeh week" },
-    legend_remaining: { en: "Time Left", hi: "Baaki Time" },
-    footer_note: { en: "Remember: “Someday” is not a day of the week.", hi: "Hamesha yaad rakho: “Someday” week ka koi day nahi hota." },
-    grid_tooltip_instruction: { en: "Hover or tap any square to view exact age and week status.", hi: "Kisi bhi square par hover ya tap karke exact age aur week status dekhein." },
-    motivational_title: { en: "What are you waiting for?", hi: "Kis baat ka wait kar rahe ho, dost?" },
-    motivational_desc: { en: "“The trouble is, you think you have time.” Keep it in view, and take one small risk on a creative dream today.", hi: "“Sabse badi galatfehmi yeh hai ki hamare paas bohot time hai.” Yaad rakho, creative dreams par chhota risk aaj hi lena padta hai." },
-    motivational_btn: { en: "Browse Someday Vault", hi: "Someday Vault Dekho" },
-    
-    // Tab 2: Vault
-    vault_tag: { en: "The Wishlist", hi: "Dil Ki Wishlist" },
-    vault_title: { en: "The Dreams We Only Think About, Never Start", hi: "Wo Dreams Jo Hum “Bas Sochte Hain, Par Karte Nahi”" },
-    vault_desc: { en: "Curated dreams most people keep postponing. Pick one and start now.", hi: "Curated dreams jo log hamesha postpone karte hain. Koi ek select karo aur ABHI START KARO!" },
-    vault_btn_custom: { en: "Add A Personal Dream", hi: "Apna Personal Dream Add Karo" },
-    vault_filter_all: { en: "All Dreams", hi: "All Dreams" },
-    vault_filter_relationships: { en: "Relationships & Family", hi: "Relationships & Family" },
-    vault_filter_creativity: { en: "Creativity & Skills", hi: "Creativity & Skills" },
-    vault_filter_adventure: { en: "Travel & Adventure", hi: "Travel & Adventure" },
-    vault_filter_legacy: { en: "Projects & Legacy", hi: "Projects & Legacy" },
+    tab_reality: { en: "My Time" },
+    tab_vault: { en: "Someday Vault" },
+    tab_blueprint: { en: "Action Plans" },
+    tab_sprint: { en: "15-Min Sprint" },
+    tab_weekly: { en: "Goals & Wins" },
+    tab_contract: { en: "Future Promise" },
+    tab_reality_mob: { en: "Time" },
+    tab_vault_mob: { en: "Vault" },
+    tab_blueprint_mob: { en: "Plans" },
+    tab_sprint_mob: { en: "Sprint" },
+    tab_weekly_mob: { en: "Wins" },
+    tab_contract_mob: { en: "Promise" },
+
+    hero_tag: { en: "Life Time Visualizer & Precision Calculator" },
+    hero_title: { en: "How Much Time Do You Have Left?" },
+    hero_note: { en: "Life in weeks" },
+    hero_desc: { en: "We all think we have plenty of time, which is why we put off our dearest dreams for ‘one day’. When you see your whole life in weeks, you realize how precious every single week is." },
+    control_title: { en: "Set Your Exact Timeline" },
+    control_birth: { en: "Birth Year & Month" },
+    control_lifespan: { en: "Target Lifespan (Years)" },
+    control_parent_age: { en: "Parent Age" },
+    control_visits: { en: "Visits Per Year" },
+    stat_weeks_lived_lbl: { en: "Weeks Lived" },
+    stat_weeks_lived_desc: { en: "of your life complete" },
+    stat_weeks_left_lbl: { en: "Weeks Left" },
+    stat_weeks_left_desc: { en: "Your golden opportunity" },
+    stat_summers_left_lbl: { en: "Summer Weekends Left" },
+    stat_summers_left_desc: { en: "Remaining summer weekends" },
+    stat_parents_left_lbl: { en: "Days Left With Parents" },
+    stat_parents_left_desc: { en: "Estimated moments left together" },
+    grid_title: { en: "Your Life As A Grid Of Weeks" },
+    grid_subtitle: { en: "One row = 1 year (52 weeks). One small square = 1 week." },
+    legend_lived: { en: "Lived" },
+    legend_logged: { en: "Logged event" },
+    legend_this_week: { en: "This Week" },
+    legend_remaining: { en: "Time Left" },
+    footer_note: { en: "Remember: “Someday” is not a day of the week." },
+    grid_tooltip_instruction: { en: "Hover or tap any square to view exact age and week status." },
+    motivational_title: { en: "What are you waiting for?" },
+    motivational_desc: { en: "“The trouble is, you think you have time.” Keep it in view, and take one small risk on a creative dream today." },
+    motivational_btn: { en: "Browse Someday Vault" },
+
+    vault_tag: { en: "The Wishlist" },
+    vault_title: { en: "The Dreams We Only Think About, Never Start" },
+    vault_desc: { en: "Curated dreams most people keep postponing. Pick one and start now." },
+    vault_btn_custom: { en: "Add A Personal Dream" },
+    vault_filter_all: { en: "All Dreams" },
+    vault_filter_relationships: { en: "Relationships & Family" },
+    vault_filter_creativity: { en: "Creativity & Skills" },
+    vault_filter_adventure: { en: "Travel & Adventure" },
+    vault_filter_legacy: { en: "Projects & Legacy" },
     cat_labels: {
-        en: { relationships: "Relationships", creativity: "Creativity", adventure: "Adventure", legacy: "Projects", other: "Milestone" },
-        hi: { relationships: "Rishte", creativity: "Creativity", adventure: "Travel", legacy: "Projects", other: "Milestone" }
+        en: { relationships: "Relationships", creativity: "Creativity", adventure: "Adventure", legacy: "Projects", other: "Milestone" }
     },
-    
-    // Tab 3: Action Plans
-    blueprint_tag: { en: "Action Blueprint Breakdown", hi: "Action Blueprint Breakdown" },
-    blueprint_title: { en: "Aapke Active Action Plans", hi: "Aapke Active Action Plans" },
-    blueprint_desc: { en: "Big dreams intimidate us. We break down every dream into a 15-minute small first step!", hi: "Big dreams humein darate hain. Hum har dream ko ek 15-minute ke small first step me break karte hain!" },
-    blueprint_progress_lbl: { en: "Total Progress", hi: "Total Progress" },
-    blueprint_empty_title: { en: "No Active Plan Yet", hi: "Abhi Koi Active Plan Plan Nahi Hai" },
-    blueprint_empty_desc: { en: "You haven't chosen any dream from the 'Someday Vault' yet. Visit the Vault to select one or add your own!", hi: "Aapne abhi tak 'Someday Vault' se koi dream choose nahi kiya hai. Vault me jaakar koi ek dream select karo ya apna khud ka add karo!" },
-    blueprint_empty_btn: { en: "Go to Someday Vault", hi: "Someday Vault Me Jaao" },
-    
-    // Tab 4: 15-Min Sprint
-    sprint_tag: { en: "Micro-Action Sprint Engine", hi: "Micro-Action Sprint Engine" },
-    sprint_title: { en: "15-Minute Quick Action Sprint", hi: "15-Minute Quick Action Sprint" },
-    sprint_desc: { en: "Destroy laziness and overthinking. Don't worry about the whole project, just focus on Step 1 for 15 minutes!", hi: "Laziness aur overthinking ko khatam karo. Poore project ka dimaag mat chalao, bas 15 minutes ke liye Step 1 par focus karo!" },
-    sprint_target_lbl: { en: "What task are you focusing on right now?", hi: "Abhi kis task par focus kar rahe ho?" },
-    sprint_start_btn: { en: "15-Min Sprint Start Karo", hi: "15-Min Sprint Start Karo" },
-    sprint_reset_btn: { en: "Reset", hi: "Reset" },
-    sprint_ambient_btn: { en: "Focus Ambient Sound (Off)", hi: "Focus Ambient Sound (Off)" },
-    sprint_ambient_on: { en: "Focus Ambient Sound (On)", hi: "Focus Ambient Sound (On)" },
-    sprint_motivation_quote: { en: "“Don't wait for motivation; action breeds motivation. 15 minutes of real work beats months of overthinking.”", hi: "“Motivation ka wait mat karo, ACTION se motivation aata hai. 15 minutes ka real work mahino ki overthinking ko khatam kar deta hai.”" },
-    
-    // Tab 5: Goals & Wins
-    weekly_tag: { en: "This Week’s Goal & Wall of Wins", hi: "Is Week Ka Goal & Wall of Wins" },
-    weekly_title: { en: "This Week’s Target & My Past Wins", hi: "Is Week Ka Target & My Past Wins" },
-    weekly_desc: { en: "Big dreams are achieved week-on-week. Set your This Week goals, and when achieved, add them to your permanent Wall of Wins!", hi: "Big dreams week-on-week poore hote hain. Apne This Week Events/Goals set karo, aur achieve hone par unhe apni permanent Wall of Wins me add karke celebrate karo!" },
-    weekly_total_wins_lbl: { en: "Total Wins Earned", hi: "Total Wins Earned" },
-    weekly_total_wins_sub: { en: "Milestones Logged", hi: "Milestones Logged" },
-    weekly_left_title: { en: "What Will You Show This Week?", hi: "Is Week Me Kya Kar Dikhana Hai?" },
-    weekly_left_badge: { en: "Active Target", hi: "Active Target" },
-    weekly_left_form_lbl: { en: "Weekly Event / Target Title", hi: "Naya Weekly Event / Target Title" },
-    weekly_left_form_day: { en: "Target Day / Date", hi: "Target Day / Date" },
-    weekly_left_form_cat: { en: "Category", hi: "Category" },
-    weekly_left_form_btn: { en: "Set This Week’s Target", hi: "Is Week Ka Target Set Karo" },
-    weekly_right_title: { en: "Wall of Fame (My Wins & Past Events)", hi: "Wall of Fame (My Wins & Past Events)" },
-    weekly_right_btn: { en: "Add Past Win", hi: "Past Win Add Karo" },
-    weekly_right_desc: { en: "See all the big and small wins you have earned in life. Whenever you feel demotivated, browse this gallery!", hi: "Aapne life me jo bhi small-big wins hasil ki hain, unhe yahan dekhein. Jab bhi demotivated feel karein, apni gallery dekhein!" },
-    
-    // Tab 6: Promise
-    contract_tag: { en: "Saccha Commitment", hi: "Saccha Commitment" },
-    contract_title: { en: "A Contract With Your Future Self", hi: "Apne Future Self Se Ek Contract (Promise)" },
-    contract_desc: { en: "Write a letter to your future self today. A promise put in writing is a promise you come back to.", hi: "Apne future self ko aaj ek written letter send karo. Jo baatein hum paper par likhte hain, unhe poora karne ke chances badh jaate hain." },
-    contract_date_lbl: { en: "Target Date:", hi: "Target Date:" },
-    contract_promise_lbl: { en: "Wo kaunsa 1 dream hai jo main har haal me complete karke rahunga/rahungi?", hi: "Wo kaunsa 1 dream hai jo main har haal me complete karke rahunga/rahungi?" },
-    contract_promise_placeholder: { en: "e.g., Record parents' life stories, solo travel, write a book...", hi: "e.g., Parents ki life story record karna, Solo travel, book write karna..." },
-    contract_message_lbl: { en: "Message / Note For Your Future Self:", hi: "Apne Future Self ke liye ek Message / Note:" },
-    contract_message_placeholder: { en: "Dear Future Me, I am making this promise today because life is short and I want to live with no regrets...", hi: "Dear Future Me, Main aaj yeh promise kar raha/rahi hu kyunki life short hai aur mujhe kisi regret ke saath nahi jeena..." },
-    contract_sig_lbl: { en: "Sign Digitally Below:", hi: "Neeche Apna Digital Signature Karo:" },
-    contract_clear_btn: { en: "Clear Signature", hi: "Clear Signature" },
-    contract_save_btn: { en: "Seal This Promise (Save)", hi: "Is Promise Ko Seal Karo (Save)" },
-    contract_list_lbl: { en: "Aapke Sealed Contracts", hi: "Aapke Sealed Contracts" },
-    
-    // Header Custom modal
-    custom_btn_add: { en: "Add New Dream", hi: "Naya Dream Add Karo" }
+
+    blueprint_tag: { en: "Action Blueprint Breakdown" },
+    blueprint_title: { en: "Your Active Action Plans" },
+    blueprint_desc: { en: "Big dreams intimidate us. We break down every dream into a 15-minute small first step." },
+    blueprint_progress_lbl: { en: "Total Progress" },
+    blueprint_empty_title: { en: "No Active Plan Yet" },
+    blueprint_empty_desc: { en: "You haven't chosen any dream from the 'Someday Vault' yet. Visit the Vault to select one or add your own!" },
+    blueprint_empty_btn: { en: "Go to Someday Vault" },
+
+    sprint_tag: { en: "Micro-Action Sprint Engine" },
+    sprint_title: { en: "15-Minute Quick Action Sprint" },
+    sprint_desc: { en: "Destroy laziness and overthinking. Don't worry about the whole project, just focus on Step 1 for 15 minutes!" },
+    sprint_target_lbl: { en: "What task are you focusing on right now?" },
+    sprint_start_btn: { en: "Start 15-Min Sprint" },
+    sprint_reset_btn: { en: "Reset" },
+    sprint_ambient_btn: { en: "Focus Ambient Sound (Off)" },
+    sprint_ambient_on: { en: "Focus Ambient Sound (On)" },
+    sprint_motivation_quote: { en: "“Don't wait for motivation; action breeds motivation. 15 minutes of real work beats months of overthinking.”" },
+
+    weekly_tag: { en: "This Week’s Goal & Wall of Wins" },
+    weekly_title: { en: "This Week’s Target & My Past Wins" },
+    weekly_desc: { en: "Big dreams are achieved week-on-week. Set your This Week goals, and when achieved, add them to your permanent Wall of Wins!" },
+    weekly_total_wins_lbl: { en: "Total Wins Earned" },
+    weekly_total_wins_sub: { en: "Milestones Logged" },
+    weekly_left_title: { en: "What Will You Show This Week?" },
+    weekly_left_badge: { en: "Active Target" },
+    weekly_left_form_lbl: { en: "Weekly Event / Target Title" },
+    weekly_left_form_day: { en: "Target Day / Date" },
+    weekly_left_form_cat: { en: "Category" },
+    weekly_left_form_btn: { en: "Set This Week’s Target" },
+    weekly_right_title: { en: "Wall of Fame (My Wins & Past Events)" },
+    weekly_right_btn: { en: "Add Past Win" },
+    weekly_right_desc: { en: "See all the big and small wins you have earned in life. Whenever you feel demotivated, browse this gallery!" },
+
+    contract_tag: { en: "True Commitment" },
+    contract_title: { en: "A Contract With Your Future Self" },
+    contract_desc: { en: "Write a letter to your future self today. A promise put in writing is a promise you come back to." },
+    contract_date_lbl: { en: "Target Date:" },
+    contract_promise_lbl: { en: "What is the one dream I commit to completing no matter what?" },
+    contract_promise_placeholder: { en: "e.g., Record parents' life stories, solo travel, write a book..." },
+    contract_message_lbl: { en: "Message / Note For Your Future Self:" },
+    contract_message_placeholder: { en: "Dear Future Me, I am making this promise today because life is short and I want to live with no regrets..." },
+    contract_sig_lbl: { en: "Sign Digitally Below:" },
+    contract_clear_btn: { en: "Clear Signature" },
+    contract_save_btn: { en: "Seal This Promise (Save)" },
+    contract_list_lbl: { en: "Your Sealed Contracts" },
+
+    custom_btn_add: { en: "Add New Dream" }
 };
 
-let currentLanguage = localStorage.getItem('someday_lang') || 'hi';
+let currentLanguage = 'en';
 
-function setLanguage(lang) {
-    currentLanguage = lang;
-    localStorage.setItem(STORAGE_KEYS.lang, lang);
+function setLanguage() {
+    currentLanguage = 'en';
+    localStorage.setItem(STORAGE_KEYS.lang, 'en');
     
     // Update data-i18n items
     document.querySelectorAll('[data-i18n]').forEach(el => {
@@ -553,12 +400,12 @@ function lifeEventEmoji(value) {
 let activeBlueprints = loadJSON(STORAGE_KEYS.blueprints, []);
 let savedContracts = loadJSON(STORAGE_KEYS.contracts, []);
 let weeklyTargets = loadJSON(STORAGE_KEYS.weeklyTargets, [
-    { id: 'wt-1', title: 'Apne mentor ko 1 thank you WhatsApp message send karna', day: 'Wednesday', emoji: 'heart', completed: false },
-    { id: 'wt-2', title: '30 Minutes park me bina phone ke walk karna', day: 'Saturday', emoji: 'activity', completed: false }
+    { id: 'wt-1', title: 'Send a thank-you message to an old mentor', day: 'Wednesday', emoji: 'heart', completed: false },
+    { id: 'wt-2', title: 'Take a 30-minute phone-free walk in the park', day: 'Saturday', emoji: 'activity', completed: false }
 ]);
 let pastAchievements = loadJSON(STORAGE_KEYS.pastAchievements, [
-    { id: 'pa-1', title: 'First Salary se Papa ke liye glasses khareede', date: '2023', badge: 'Heartwarming', note: 'Papa ki smile sabse sweet thi.' },
-    { id: 'pa-2', title: '10km Walk Challenge complete kiya', date: 'Last Month', badge: 'Overcame Fear', note: 'Pehle lagta tha nahi ho payega.' }
+    { id: 'pa-1', title: 'Bought glasses for Dad with my first salary', date: '2023', badge: 'Heartwarming', note: 'His smile was priceless.' },
+    { id: 'pa-2', title: 'Completed the 10km Walk Challenge', date: 'Last Month', badge: 'Overcame Fear', note: 'Thought I could not do it at first.' }
 ]);
 let currentFilter = 'all';
 let lifeGridEvents = loadJSON(STORAGE_KEYS.lifeEvents, {});
@@ -885,10 +732,8 @@ function renderVaultItems() {
         const card = document.createElement('div');
         card.className = 'record';
 
-        const benefitLabel = currentLanguage === 'en' ? 'Benefit' : 'Fayda';
-        const buttonText = isAlreadyAdopted 
-            ? (currentLanguage === 'en' ? 'Plan already added' : 'Plan me added hai')
-            : (currentLanguage === 'en' ? 'Start this plan' : 'Is plan ko shuru karo');
+        const benefitLabel = 'Benefit';
+        const buttonText = isAlreadyAdopted ? 'Plan already added' : 'Start this plan';
 
         card.innerHTML = `
             <div class="record__media">
@@ -919,7 +764,7 @@ function renderVaultItems() {
     });
 
     if (filtered.length === 0) {
-        container.innerHTML = `<p class="record record--empty">${currentLanguage === 'en' ? 'No dreams in this category yet. Add your own.' : 'Is category me abhi koi dream nahi hai. Apna khud ka add karo.'}</p>`;
+        container.innerHTML = `<p class="record record--empty">No dreams in this category yet. Add your own.</p>`;
     }
 
     refreshIcons();
@@ -962,9 +807,9 @@ function adoptVaultItem(id) {
     renderBlueprints();
     updateSprintSelect();
 
-    const adoptedTitle = item.title[currentLanguage];
-    const toastTitle = currentLanguage === 'en' ? 'Plan Adopted!' : 'Plan Ban Gaya!';
-    const toastDesc = currentLanguage === 'en' ? `"${adoptedTitle}" has been added to your Active Plans.` : `"${adoptedTitle}" aapke Active Plans me add ho gaya.`;
+    const adoptedTitle = item.title.en;
+    const toastTitle = 'Plan Adopted!';
+    const toastDesc = `"${adoptedTitle}" has been added to your Active Plans.`;
     celebrate(toastTitle, toastDesc, false);
 
     switchTab('blueprint');
@@ -1010,10 +855,10 @@ function renderBlueprints() {
         const card = document.createElement('div');
         card.className = 'plan';
 
-        const createdLabel = currentLanguage === 'en' ? 'Created' : 'Banaya gaya';
-        const completedLabel = currentLanguage === 'en' ? 'completed' : 'poore hue';
-        const actionLabel = currentLanguage === 'en' ? 'Action steps' : 'Action steps';
-        const phaseLabel = currentLanguage === 'en' ? 'Phase' : 'Phase';
+        const createdLabel = 'Created';
+        const completedLabel = 'completed';
+        const actionLabel = 'Action steps';
+        const phaseLabel = 'Phase';
 
         let stepsHtml = bp.steps.map((step, idx) => {
             const stepTitle = vaultItem ? (vaultItem.steps[currentLanguage] ? vaultItem.steps[currentLanguage][idx] : step.title) : step.title;
@@ -1081,7 +926,7 @@ function toggleStep(bpId, stepIdx) {
     renderBlueprints();
 
     if (bp.steps[stepIdx].completed) {
-        celebrate('Kamaal Kar Diya!', 'Kya baat hai! Aapne alasy ko hara diya.');
+        celebrate('Well Done!', 'Great job! You beat procrastination.');
     }
 }
 
@@ -1091,7 +936,7 @@ function deleteBlueprint(bpId) {
     renderVaultItems();
     renderBlueprints();
     updateSprintSelect();
-    showToast('Plan Remove Kar Diya', 'Item aapke active plans se remove ho gaya.');
+    showToast('Plan Removed', 'Item has been removed from your active plans.');
 }
 
 function saveBlueprintsToStorage() {
@@ -1116,8 +961,8 @@ function toggleSprintTimer() {
 
 function startSprintTimer() {
     isSprintRunning = true;
-    document.getElementById('sprint-start-btn').innerHTML = `<i data-lucide="pause" class="icon"></i> Sprint pause`;
-    document.getElementById('sprint-status-label').innerText = 'Focus Lagao! 15 Min Action!';
+    document.getElementById('sprint-start-btn').innerHTML = `<i data-lucide="pause" class="icon"></i> Pause sprint`;
+    document.getElementById('sprint-status-label').innerText = 'Stay Focused! 15-Min Action!';
 
     sprintInterval = setInterval(() => {
         if (sprintSecondsLeft > 0) {
@@ -1127,8 +972,8 @@ function startSprintTimer() {
             pauseSprintTimer();
             triggerConfetti();
             playSprintFinishChime();
-            showToast('Sprint Poora Hua!', '15 Minutes Ka Asli Kaam Ho Gaya!');
-            document.getElementById('sprint-status-label').innerText = 'Mubarak ho, sprint complete!';
+            showToast('Sprint Complete!', '15 minutes of real focused work done!');
+            document.getElementById('sprint-status-label').innerText = 'Congratulations, sprint complete!';
         }
     }, 1000);
 
@@ -1138,8 +983,8 @@ function startSprintTimer() {
 function pauseSprintTimer() {
     isSprintRunning = false;
     clearInterval(sprintInterval);
-    document.getElementById('sprint-start-btn').innerHTML = `<i data-lucide="play" class="icon"></i> Sprint resume`;
-    document.getElementById('sprint-status-label').innerText = 'Sprint ruka hua hai';
+    document.getElementById('sprint-start-btn').innerHTML = `<i data-lucide="play" class="icon"></i> Resume sprint`;
+    document.getElementById('sprint-status-label').innerText = 'Sprint paused';
     refreshIcons();
 }
 
@@ -1147,8 +992,8 @@ function resetSprintTimer() {
     pauseSprintTimer();
     sprintSecondsLeft = 15 * 60;
     updateSprintTimerDisplay();
-    document.getElementById('sprint-start-btn').innerHTML = `<i data-lucide="play" class="icon"></i> 15-min sprint shuru`;
-    document.getElementById('sprint-status-label').innerText = 'Taiyaar ho? Play dabao!';
+    document.getElementById('sprint-start-btn').innerHTML = `<i data-lucide="play" class="icon"></i> Start 15-Min Sprint`;
+    document.getElementById('sprint-status-label').innerText = 'Ready? Press Play!';
     refreshIcons();
 }
 
@@ -1226,7 +1071,7 @@ function renderWeeklyTargets() {
     container.innerHTML = '';
 
     if (weeklyTargets.length === 0) {
-        container.innerHTML = `<p class="list-empty">Is hafte ka koi target set nahi hai. Form se add karein!</p>`;
+        container.innerHTML = `<p class="list-empty">No weekly targets set yet. Add one using the form!</p>`;
         return;
     }
 
@@ -1270,7 +1115,7 @@ function handleWeeklyTargetSubmit(e) {
     const newTarget = {
         id: 'wt-' + Date.now(),
         title: titleInput.value.trim(),
-        day: dayInput ? dayInput.value : 'Aaj Hi (Today)',
+        day: dayInput ? dayInput.value : 'Today',
         emoji: emojiInput ? emojiInput.value : 'target',
         completed: false
     };
@@ -1283,7 +1128,7 @@ function handleWeeklyTargetSubmit(e) {
     titleInput.focus();
 
     renderWeeklyTargets();
-    celebrate('Weekly Target Set!', `"${newTarget.title}" focus me add ho gaya.`, false);
+    celebrate('Weekly Target Set!', `"${newTarget.title}" added to your focus list.`, false);
 }
 
 function completeWeeklyTarget(id) {
@@ -1293,9 +1138,9 @@ function completeWeeklyTarget(id) {
     const newAchievement = {
         id: 'pa-' + Date.now(),
         title: wt.title,
-        date: `Is Week (${wt.day})`,
-        badge: '🌟 Weekly Win',
-        note: 'Is week set kiya tha aur successfully complete kar liya!'
+        date: `This Week (${wt.day})`,
+        badge: 'Weekly Win',
+        note: 'Set this week and successfully completed!'
     };
 
     pastAchievements.unshift(newAchievement);
@@ -1307,7 +1152,7 @@ function completeWeeklyTarget(id) {
     renderWeeklyTargets();
     renderPastAchievements();
 
-    celebrate('Waah! Win Earned!', `"${wt.title}" Wall of Wins me add ho gaya!`);
+    celebrate('Win Earned!', `"${wt.title}" has been added to your Wall of Wins!`);
 }
 
 function deleteWeeklyTarget(id) {
@@ -1351,7 +1196,7 @@ function handlePastAchievementSubmit(e) {
     toggleAddPastModal();
 
     renderPastAchievements();
-    celebrate('Win Save Ho Gayi!', `"${title}" Wall of Wins me shaamil ho gaya.`);
+    celebrate('Win Saved!', `"${title}" added to your Wall of Wins.`);
 }
 
 function renderPastAchievements() {
@@ -1364,7 +1209,7 @@ function renderPastAchievements() {
     container.innerHTML = '';
 
     if (pastAchievements.length === 0) {
-        container.innerHTML = `<p class="list-empty">Abhi tak koi past win log nahi hui. Pehli win add karein!</p>`;
+        container.innerHTML = `<p class="list-empty">No past wins logged yet. Add your first win!</p>`;
         return;
     }
 
@@ -1476,7 +1321,7 @@ function saveContract() {
     const message = document.getElementById('contract-message').value;
 
     if (!promise || !message) {
-        showToast('Warning', 'Aapna promise aur message complete karein.');
+        showToast('Warning', 'Please complete both your promise and message.');
         return;
     }
 
@@ -1496,7 +1341,7 @@ function saveContract() {
     document.getElementById('contract-promise').value = '';
     document.getElementById('contract-message').value = '';
 
-    celebrate('Waada Seal Ho Gaya!', 'Aapka promise local vault me save ho gaya.');
+    celebrate('Promise Sealed!', 'Your contract has been saved to your local vault.');
 }
 
 function renderContractsList() {
@@ -1505,7 +1350,7 @@ function renderContractsList() {
     container.innerHTML = '';
 
     if (savedContracts.length === 0) {
-        container.innerHTML = `<p class="list-empty">Abhi tak koi contract seal nahi kiya. Upar apna waada likhein.</p>`;
+        container.innerHTML = `<p class="list-empty">No contracts sealed yet. Write your promise above.</p>`;
         return;
     }
 
@@ -1561,8 +1406,8 @@ function handleCustomDreamSubmit(e) {
         steps: [
             { id: 0, title: step1, completed: false, isFirstStep: true },
             { id: 1, title: step2, completed: false, isFirstStep: false },
-            { id: 2, title: 'Main Milestone complete karo', completed: false, isFirstStep: false },
-            { id: 3, title: 'Win celebrate karo!', completed: false, isFirstStep: false }
+            { id: 2, title: 'Complete the main milestone', completed: false, isFirstStep: false },
+            { id: 3, title: 'Celebrate your win!', completed: false, isFirstStep: false }
         ],
         createdAt: new Date().toLocaleDateString()
     };
@@ -1575,7 +1420,7 @@ function handleCustomDreamSubmit(e) {
     // UX: reset the form so the next dream starts blank
     const form = document.getElementById('custom-dream-form');
     if (form) form.reset();
-    celebrate('Naya Dream Add Kar Diya!', `"${title}" ka plan ready hai.`, false);
+    celebrate('New Dream Added!', `Your action plan for "${title}" is ready.`, false);
 
     switchTab('blueprint');
 }
@@ -1916,7 +1761,7 @@ function collectSheetSnapshot() {
             lifespan: localStorage.getItem(STORAGE_KEYS.lifespan) || '',
             parentAge: localStorage.getItem(STORAGE_KEYS.parentAge) || '',
             visitsYear: localStorage.getItem(STORAGE_KEYS.visits_year || STORAGE_KEYS.visitsYear) || '',
-            lang: localStorage.getItem(STORAGE_KEYS.lang) || currentLanguage || 'hi',
+            lang: 'en',
             updated_at: now
         };
     } catch (e) {}
@@ -2020,7 +1865,7 @@ function scheduleSheetPush() {
 function pushSheetNow(silent) {
     const cfg = getSheetConfig();
     if (!cfg.enabled || !cfg.url || !cfg.token) {
-        if (!silent) showToast('Cloud Sync off', 'Apps Script URL + token set karo, Enable on karo.');
+        if (!silent) showToast('Cloud Sync off', 'Set Apps Script URL + token and enable sync.');
         return Promise.resolve(false);
     }
     if (sheetSyncing) return Promise.resolve(false);
@@ -2050,7 +1895,7 @@ function pushSheetNow(silent) {
 function pullSheetNow() {
     const cfg = getSheetConfig();
     if (!cfg.url || !cfg.token) {
-        showToast('Cloud Sync off', 'Apps Script URL + token set karo.');
+        showToast('Cloud Sync off', 'Set Apps Script URL + token first.');
         return Promise.resolve(false);
     }
     setSyncStatus('Pulling…', 'warn');
@@ -2062,7 +1907,7 @@ function pullSheetNow() {
                 applySheetSnapshot(j.data);
                 try { localStorage.setItem(SHEET_LS.lastSync, sheetNow()); } catch (e) {}
                 setSyncStatus('Pulled ✓ ' + new Date().toLocaleTimeString(), 'ok');
-                showToast('Cloud pull done', 'Sheet data merge ho gaya.');
+                showToast('Cloud pull done', 'Sheet data merged.');
                 return true;
             }
             setSyncStatus('Pull failed: ' + ((j && j.error) || 'unknown'), 'err');

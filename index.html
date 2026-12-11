@@ -60,7 +60,7 @@
             <nav class="tabs" role="tablist" aria-label="Sections">
                 <button type="button" onclick="switchTab('reality')" id="tab-btn-reality" role="tab" aria-selected="true" class="nav-tab tab">
                     <i data-lucide="grid-3x3" class="icon"></i>
-                    <span data-i18n="tab_reality">Mera Time</span>
+                    <span data-i18n="tab_reality">My Time</span>
                 </button>
                 <button type="button" onclick="switchTab('vault')" id="tab-btn-vault" role="tab" aria-selected="false" class="nav-tab tab">
                     <i data-lucide="compass" class="icon"></i>
@@ -91,11 +91,6 @@
                     <i data-lucide="moon" id="theme-icon-moon" class="icon"></i>
                     <span class="theme-label" id="theme-text">Dark</span>
                 </button>
-
-                <div class="langs" role="group" aria-label="Language">
-                    <button type="button" onclick="setLanguage('en')" id="lang-btn-en" class="lang-toggle-btn lang">EN</button>
-                    <button type="button" onclick="setLanguage('hi')" id="lang-btn-hi" class="lang-toggle-btn lang is-active">HI/EN</button>
-                </div>
             </div>
         </div>
     </header>
@@ -134,9 +129,9 @@
             <div class="hero-banner">
                 <div class="screen-head">
                     <h2>
-                        <span data-i18n="hero_title">Aapka Kitna Time Baaki Hai?</span>
+                        <span data-i18n="hero_title">How Much Time Do You Have Left?</span>
                     </h2>
-                    <p class="lead" data-i18n="hero_desc">Hum sab sochte hain ki hamare paas bohot time hai, isliye hum apne sweet dreams “Ek Din Karenge” par chor dete hain. Jab aap apni full life ko weeks me dekhte hain, tab samajh aata hai ki har ek week kitna important hai!</p>
+                    <p class="lead" data-i18n="hero_desc">We all think we have plenty of time, which is why we put off our dearest dreams for ‘one day’. When you see your whole life in weeks, you realize how precious every single week is.</p>
                 </div>
             </div>
 
@@ -161,14 +156,14 @@
                             <dd id="stat-summers-left" class="num">52</dd>
                         </div>
                         <div>
-                            <dt data-i18n="stat_parents_left_lbl">Parents Se Milne Ke Remaining Days</dt>
+                            <dt data-i18n="stat_parents_left_lbl">Days Left With Parents</dt>
                             <dd id="stat-parent-visits" class="num">72</dd>
                         </div>
                     </dl>
                 </div>
 
                 <div class="controls">
-                    <p class="muted" data-i18n="control_title">Apni Exact Timeline Set Karo</p>
+                    <p class="muted" data-i18n="control_title">Set Your Exact Timeline</p>
                     <div class="controls__row">
                         <div>
                             <label for="input-birthdate" data-i18n="control_birth">Birth Year &amp; Month</label>
@@ -180,11 +175,11 @@
                         </div>
                     </div>
                     <div class="controls__inline">
-                        <label for="input-parent-age" data-i18n="control_parent_age">Parents Ki Age</label>
+                        <label for="input-parent-age" data-i18n="control_parent_age">Parent Age</label>
                         <input type="number" id="input-parent-age" value="62" min="1" max="100" onchange="updateLifeGrid()" class="small-input">
                     </div>
                     <div class="controls__inline">
-                        <label for="input-visits-year" data-i18n="control_visits">Year Me Kitni Baar Milte Ho?</label>
+                        <label for="input-visits-year" data-i18n="control_visits">Visits Per Year</label>
                         <input type="number" id="input-visits-year" value="4" min="1" max="365" onchange="updateLifeGrid()" class="small-input">
                     </div>
                 </div>
@@ -193,14 +188,14 @@
             <section class="grid-block" aria-labelledby="grid-title">
                 <div class="grid-block__head">
                     <div>
-                        <h3 id="grid-title" data-i18n="grid_title">Aapki Life Ka Visual Grid Matrix</h3>
-                        <p data-i18n="grid_subtitle">Har row = 1 Year (52 Weeks). Har small square = 1 Week.</p>
+                        <h3 id="grid-title" data-i18n="grid_title">Your Life As A Grid Of Weeks</h3>
+                        <p data-i18n="grid_subtitle">One row = 1 year (52 weeks). One small square = 1 week.</p>
                     </div>
                     <ul class="legend">
                         <li><span class="mark-key mark-key--lived"></span><span data-i18n="legend_lived">Lived</span></li>
                         <li><span class="mark-key mark-key--logged"></span><span data-i18n="legend_logged">Logged event</span></li>
                         <li><span class="mark-key mark-key--now"></span><span data-i18n="legend_this_week">This Week</span></li>
-                        <li><span class="mark-key"></span><span data-i18n="legend_remaining">Baaki Time</span></li>
+                        <li><span class="mark-key"></span><span data-i18n="legend_remaining">Time Left</span></li>
                     </ul>
                 </div>
 
@@ -211,7 +206,7 @@
                 </div>
 
                 <p id="grid-tooltip" class="tooltip-line">
-                    <span data-i18n="grid_tooltip_instruction">Kisi bhi square par hover ya tap karke exact age aur week status dekhein.</span>
+                    <span data-i18n="grid_tooltip_instruction">Hover or tap any square to view exact age and week status.</span>
                     <span id="tooltip-detail" class="num"></span>
                 </p>
             </section>
@@ -237,17 +232,17 @@
                             <button type="button" onclick="syncSheetNow()" class="btn btn--quiet"><i data-lucide="refresh-cw" class="icon"></i>Sync now</button>
                         </div>
                     </div>
-                    <p class="sync__note">Local save pehle hota hai, Sheet backup aur cross-device copy hai. Setup: SHEET_DB_SETUP.md</p>
+                    <p class="sync__note">Saved locally first; Google Sheet acts as backup and cross-device sync. Setup: SHEET_DB_SETUP.md</p>
                 </div>
             </details>
 
             <div class="closing">
                 <p>
-                    <strong data-i18n="motivational_title">Kis baat ka wait kar rahe ho, dost?</strong>
-                    <span data-i18n="motivational_desc">“Sabse badi galatfehmi yeh hai ki hamare paas bohot time hai.” Yaad rakho, creative dreams par chhota risk aaj hi lena padta hai.</span>
+                    <strong data-i18n="motivational_title">What are you waiting for?</strong>
+                    <span data-i18n="motivational_desc">“The trouble is, you think you have time.” Keep it in view, and take one small risk on a creative dream today.</span>
                 </p>
                 <button type="button" onclick="switchTab('vault')" class="btn btn--line">
-                    <span data-i18n="motivational_btn">Someday Vault Dekho</span>
+                    <span data-i18n="motivational_btn">Browse Someday Vault</span>
                     <i data-lucide="arrow-right" class="icon"></i>
                 </button>
             </div>
@@ -258,12 +253,12 @@
             <div class="hero-banner hero-banner--vault">
                 <div class="screen-head screen-head--split">
                     <div>
-                        <h2 data-i18n="vault_title">Wo Dreams Jo Hum “Bas Sochte Hain, Par Karte Nahi”</h2>
-                        <p class="lead" data-i18n="vault_desc">Curated dreams jo log hamesha postpone karte hain. Koi ek select karo aur ABHI START KARO!</p>
+                        <h2 data-i18n="vault_title">The Dreams We Only Think About, Never Start</h2>
+                        <p class="lead" data-i18n="vault_desc">Curated dreams most people keep postponing. Pick one and start now.</p>
                     </div>
                     <button type="button" onclick="openCustomModal()" class="btn">
                         <i data-lucide="plus" class="icon"></i>
-                        <span data-i18n="vault_btn_custom">Apna Personal Dream Add Karo</span>
+                        <span data-i18n="vault_btn_custom">Add A Personal Dream</span>
                     </button>
                 </div>
             </div>
@@ -285,8 +280,8 @@
         <section id="tab-blueprint" class="tab-content">
             <div class="screen-head screen-head--split">
                 <div>
-                    <h2 data-i18n="blueprint_title">Aapke Active Action Plans</h2>
-                    <p class="lead" data-i18n="blueprint_desc">Big dreams humein darate hain. Hum har dream ko ek 15-minute ke small first step me break karte hain!</p>
+                    <h2 data-i18n="blueprint_title">Your Active Action Plans</h2>
+                    <p class="lead" data-i18n="blueprint_desc">Big dreams intimidate us. We break down every dream into a 15-minute small first step.</p>
                 </div>
                 <div id="overall-progress-box" class="progress-bar">
                     <span id="blueprint-stats" class="num">0 of 0 Steps Done</span>
@@ -296,11 +291,11 @@
 
             <div id="blueprint-empty" class="well">
                 <p class="empty-mark"><i data-lucide="compass" class="icon"></i></p>
-                <h3 data-i18n="blueprint_empty_title">Abhi Koi Active Plan Plan Nahi Hai</h3>
-                <p class="record__desc" data-i18n="blueprint_empty_desc">Aapne abhi tak 'Someday Vault' se koi dream choose nahi kiya hai. Vault me jaakar koi ek dream select karo ya apna khud ka add karo!</p>
+                <h3 data-i18n="blueprint_empty_title">No Active Plan Yet</h3>
+                <p class="record__desc" data-i18n="blueprint_empty_desc">You haven't chosen any dream from the 'Someday Vault' yet. Visit the Vault to select one or add your own!</p>
                 <p class="form-actions">
                     <button type="button" onclick="switchTab('vault')" class="btn btn--line">
-                        <span data-i18n="blueprint_empty_btn">Someday Vault Me Jaao</span>
+                        <span data-i18n="blueprint_empty_btn">Go to Someday Vault</span>
                     </button>
                 </p>
             </div>
@@ -315,9 +310,9 @@
             <div class="sprint">
                 <div class="sprint__head">
                     <h2 data-i18n="sprint_title">15-Minute Quick Action Sprint</h2>
-                    <p class="lead" data-i18n="sprint_desc">Laziness aur overthinking ko khatam karo. Poore project ka dimaag mat chalao, bas 15 minutes ke liye Step 1 par focus karo!</p>
+                    <p class="lead" data-i18n="sprint_desc">Destroy laziness and overthinking. Don't worry about the whole project, just focus on Step 1 for 15 minutes!</p>
                     <div>
-                        <label for="sprint-target-select" data-i18n="sprint_target_lbl">Abhi kis task par focus kar rahe ho?</label>
+                        <label for="sprint-target-select" data-i18n="sprint_target_lbl">What task are you focusing on right now?</label>
                         <select id="sprint-target-select">
                             <option value="General Focus Sprint">General 15-Minute Friction Buster</option>
                         </select>
@@ -332,7 +327,7 @@
                         </svg>
                         <div class="timer__readout">
                             <span id="sprint-timer-display" class="timer__figure">15:00</span>
-                            <span id="sprint-status-label" class="timer__state">Ready Ho? Play Dabao!</span>
+                            <span id="sprint-status-label" class="timer__state">Ready? Press Play!</span>
                         </div>
                     </div>
                 </div>
@@ -340,7 +335,7 @@
                 <div class="sprint__controls">
                     <button type="button" id="sprint-start-btn" onclick="toggleSprintTimer()" class="btn">
                         <i data-lucide="play" class="icon"></i>
-                        <span data-i18n="sprint_start_btn">15-Min Sprint Start Karo</span>
+                        <span data-i18n="sprint_start_btn">Start 15-Min Sprint</span>
                     </button>
                     <button type="button" onclick="resetSprintTimer()" class="btn btn--line">
                         <i data-lucide="refresh-cw" class="icon"></i>
@@ -352,7 +347,7 @@
                     </button>
                 </div>
 
-                <p class="sprint__quote" data-i18n="sprint_motivation_quote">“Motivation ka wait mat karo, ACTION se motivation aata hai. 15 minutes ka real work mahino ki overthinking ko khatam kar deta hai.”</p>
+                <p class="sprint__quote" data-i18n="sprint_motivation_quote">“Don't wait for motivation; action breeds motivation. 15 minutes of real work beats months of overthinking.”</p>
             </div>
         </section>
 
@@ -360,8 +355,8 @@
         <section id="tab-weekly" class="tab-content">
             <div class="screen-head screen-head--split">
                 <div>
-                    <h2 data-i18n="weekly_title">Is Week Ka Target &amp; My Past Wins</h2>
-                    <p class="lead" data-i18n="weekly_desc">Big dreams week-on-week poore hote hain. Apne This Week Events/Goals set karo, aur achieve hone par unhe apni permanent Wall of Wins me add karke celebrate karo!</p>
+                    <h2 data-i18n="weekly_title">This Week’s Target &amp; My Past Wins</h2>
+                    <p class="lead" data-i18n="weekly_desc">Big dreams are achieved week-on-week. Set your This Week goals, and when achieved, add them to your permanent Wall of Wins!</p>
                 </div>
                 <p class="progress-bar">
                     <span class="figure num" id="total-achievements-count">0</span>
@@ -375,20 +370,20 @@
                     <div class="well__head">
                         <h3>
                             <span data-lucide="calendar" class="icon"></span>
-                            <span data-i18n="weekly_left_title">Is Week Me Kya Kar Dikhana Hai?</span>
+                            <span data-i18n="weekly_left_title">What Will You Show This Week?</span>
                         </h3>
                     </div>
 
                     <form onsubmit="handleWeeklyTargetSubmit(event)" class="form-row">
                         <div>
-                            <label for="weekly-target-title" data-i18n="weekly_left_form_lbl">Naya Weekly Event / Target Title</label>
-                            <input type="text" id="weekly-target-title" required placeholder="e.g., Wednesday ko 5km walk, Saturday ko mentor ko message…">
+                            <label for="weekly-target-title" data-i18n="weekly_left_form_lbl">Weekly Event / Target Title</label>
+                            <input type="text" id="weekly-target-title" required placeholder="e.g., 5km walk on Wednesday, message mentor on Saturday…">
                         </div>
                         <div class="form-row--two">
                             <div>
                                 <label for="weekly-target-day" data-i18n="weekly_left_form_day">Target Day / Date</label>
                                 <select id="weekly-target-day">
-                                    <option value="Aaj Hi (Today)">Aaj Hi (Today)</option>
+                                    <option value="Today">Today</option>
                                     <option value="Monday">Monday</option>
                                     <option value="Tuesday">Tuesday</option>
                                     <option value="Wednesday">Wednesday</option>
@@ -399,7 +394,7 @@
                                 </select>
                             </div>
                             <div>
-                                <label for="weekly-target-emoji" data-i18n="weekly_left_form_cat">Emoji / Category</label>
+                                <label for="weekly-target-emoji" data-i18n="weekly_left_form_cat">Category</label>
                                 <select id="weekly-target-emoji">
                                     <option value="target">Focus target</option>
                                     <option value="activity">Health &amp; fitness</option>
@@ -411,7 +406,7 @@
                         </div>
                         <button type="submit" class="btn">
                             <i data-lucide="plus" class="icon"></i>
-                            <span data-i18n="weekly_left_form_btn">Is Week Ka Target Set Karo</span>
+                            <span data-i18n="weekly_left_form_btn">Set This Week’s Target</span>
                         </button>
                     </form>
 
@@ -429,7 +424,7 @@
                         </h3>
                         <button type="button" onclick="toggleAddPastModal()" class="btn btn--quiet">
                             <i data-lucide="plus" class="icon"></i>
-                            <span data-i18n="weekly_right_btn">Past Win Add Karo</span>
+                            <span data-i18n="weekly_right_btn">Add Past Win</span>
                         </button>
                     </div>
 
@@ -440,8 +435,8 @@
                         </div>
                         <div class="form-row--two">
                             <div>
-                                <label for="past-win-date">Kab hua tha?</label>
-                                <input type="text" id="past-win-date" placeholder="e.g., 2023, 2 years pehle">
+                                <label for="past-win-date">When did it happen?</label>
+                                <input type="text" id="past-win-date" placeholder="e.g., 2023, 2 years ago">
                             </div>
                             <div>
                                 <label for="past-win-badge">Badge</label>
@@ -454,16 +449,16 @@
                             </div>
                         </div>
                         <div>
-                            <label for="past-win-note">Kuch sweet memory (optional)</label>
-                            <input type="text" id="past-win-note" placeholder="Is din kaisa feel hua tha?">
+                            <label for="past-win-note">Sweet memory (optional)</label>
+                            <input type="text" id="past-win-note" placeholder="How did that day feel?">
                         </div>
                         <div class="form-actions">
                             <button type="button" onclick="toggleAddPastModal()" class="btn btn--line">Cancel</button>
-                            <button type="submit" class="btn">Win save karo</button>
+                            <button type="submit" class="btn">Save win</button>
                         </div>
                     </form>
 
-                    <p class="record__desc" data-i18n="weekly_right_desc">Aapne life me jo bhi small-big wins hasil ki hain, unhe yahan dekhein. Jab bhi demotivated feel karein, apni gallery dekhein!</p>
+                    <p class="record__desc" data-i18n="weekly_right_desc">See all the big and small wins you have earned in life. Whenever you feel demotivated, browse this gallery!</p>
 
                     <div id="past-achievements-list" class="list">
                         <!-- wins rendered by app.js -->
@@ -477,8 +472,8 @@
             <div class="contract">
                 <div class="contract__head">
                     <div class="screen-head">
-                        <h2 data-i18n="contract_title">Apne Future Self Se Ek Contract (Promise)</h2>
-                        <p class="lead" data-i18n="contract_desc">Apne future self ko aaj ek written letter send karo. Jo baatein hum paper par likhte hain, unhe poora karne ke chances badh jaate hain.</p>
+                        <h2 data-i18n="contract_title">A Contract With Your Future Self</h2>
+                        <p class="lead" data-i18n="contract_desc">Write a letter to your future self today. A promise put in writing is a promise you come back to.</p>
                     </div>
                     <img src="assets/img/contract-seal.jpg" alt="" class="contract__seal" loading="lazy">
                 </div>
@@ -490,17 +485,17 @@
                     </div>
 
                     <div>
-                        <label for="contract-promise" data-i18n="contract_promise_lbl">Wo kaunsa 1 dream hai jo main har haal me complete karke rahunga/rahungi?</label>
-                        <input type="text" id="contract-promise" data-i18n-placeholder="contract_promise_placeholder" placeholder="e.g., Parents ki life story record karna, Solo travel, book write karna…">
+                        <label for="contract-promise" data-i18n="contract_promise_lbl">What is the one dream I commit to completing no matter what?</label>
+                        <input type="text" id="contract-promise" data-i18n-placeholder="contract_promise_placeholder" placeholder="e.g., Record parents' life stories, solo travel, write a book…">
                     </div>
 
                     <div>
-                        <label for="contract-message" data-i18n="contract_message_lbl">Apne Future Self ke liye ek Message / Note:</label>
-                        <textarea id="contract-message" rows="4" data-i18n-placeholder="contract_message_placeholder" placeholder="Dear Future Me, Main aaj yeh promise kar raha/rahi hu kyunki life short hai aur mujhe kisi regret ke saath nahi jeena…"></textarea>
+                        <label for="contract-message" data-i18n="contract_message_lbl">Message / Note For Your Future Self:</label>
+                        <textarea id="contract-message" rows="4" data-i18n-placeholder="contract_message_placeholder" placeholder="Dear Future Me, I am making this promise today because life is short and I want to live with no regrets…"></textarea>
                     </div>
 
                     <div>
-                        <span class="field-label" data-i18n="contract_sig_lbl">Neeche Apna Digital Signature Karo:</span>
+                        <span class="field-label" data-i18n="contract_sig_lbl">Sign Digitally Below:</span>
                         <div class="signature">
                             <canvas id="signature-pad" aria-label="Signature pad, draw with a pointer"></canvas>
                             <button type="button" onclick="clearSignature()" class="btn btn--quiet signature__clear" data-i18n="contract_clear_btn">Clear Signature</button>
@@ -510,13 +505,13 @@
                     <div class="form-actions">
                         <button type="button" onclick="saveContract()" class="btn">
                             <i data-lucide="lock" class="icon"></i>
-                            <span data-i18n="contract_save_btn">Is Promise Ko Seal Karo (Save)</span>
+                            <span data-i18n="contract_save_btn">Seal This Promise (Save)</span>
                         </button>
                     </div>
                 </div>
 
                 <div id="saved-contracts-container" class="sealed">
-                    <h3 data-i18n="contract_list_lbl">Aapke Sealed Contracts</h3>
+                    <h3 data-i18n="contract_list_lbl">Your Sealed Contracts</h3>
                     <div id="contracts-list">
                         <!-- sealed contracts rendered by app.js -->
                     </div>
@@ -593,21 +588,21 @@
             </button>
 
             <div>
-                <h3 id="custom-heading">Apna Personal Dream Add Karo</h3>
-                <p class="modal__sub">Aisi kaunsi cheez hai jo aap months se soch rahe hain, par start nahi ki?</p>
+                <h3 id="custom-heading">Add Your Personal Dream</h3>
+                <p class="modal__sub">What is something you have been thinking about for months, but haven't started yet?</p>
             </div>
 
             <form id="custom-dream-form" onsubmit="handleCustomDreamSubmit(event)" class="form-row">
                 <div>
-                    <label for="custom-title">Dream ya aspiration ka naam</label>
-                    <input type="text" id="custom-title" required placeholder="e.g., Photo book banana, Guitar seekhna, Solo trip…">
+                    <label for="custom-title">Dream or aspiration title</label>
+                    <input type="text" id="custom-title" required placeholder="e.g., Create a photo book, Learn guitar, Take a solo trip…">
                 </div>
 
                 <div class="form-row--two">
                     <div>
                         <label for="custom-category">Category</label>
                         <select id="custom-category">
-                            <option value="relationships">Rishte &amp; Parivaar</option>
+                            <option value="relationships">Relationships &amp; Family</option>
                             <option value="creativity">Creativity &amp; Skills</option>
                             <option value="adventure">Travel &amp; Adventure</option>
                             <option value="legacy">Projects &amp; Legacy</option>
@@ -625,18 +620,18 @@
                 </div>
 
                 <div>
-                    <label for="custom-step1">15-minute ka first step (sabse important)</label>
-                    <input type="text" id="custom-step1" required placeholder="e.g., Blank document banana, 1 call karna, notebook khareedna…">
+                    <label for="custom-step1">15-minute first step (most important)</label>
+                    <input type="text" id="custom-step1" required placeholder="e.g., Create a blank document, Make 1 phone call, Buy a notebook…">
                 </div>
 
                 <div>
                     <label for="custom-step2">7-day next step</label>
-                    <input type="text" id="custom-step2" required placeholder="e.g., Daily 15 minutes practice karna…">
+                    <input type="text" id="custom-step2" required placeholder="e.g., Practice for 15 minutes daily…">
                 </div>
 
                 <div class="form-actions">
                     <button type="button" onclick="closeCustomModal()" class="btn btn--line">Cancel</button>
-                    <button type="submit" class="btn">Plan banayein</button>
+                    <button type="submit" class="btn">Create Plan</button>
                 </div>
             </form>
         </div>
@@ -645,7 +640,7 @@
     <div id="toast" class="toast" role="status" aria-live="polite">
         <i data-lucide="check" class="icon"></i>
         <div>
-            <p id="toast-title" class="toast__title">Shabaash!</p>
+            <p id="toast-title" class="toast__title">Well Done!</p>
             <p id="toast-msg" class="toast__msg">Action completed.</p>
         </div>
     </div>
