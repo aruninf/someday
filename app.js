@@ -853,6 +853,17 @@ function updateLifeGrid() {
 }
 
 const VAULT_MARKS = { relationships: 'heart', creativity: 'music', adventure: 'plane', legacy: 'briefcase', other: 'star' };
+const CATEGORY_IMAGES = {
+    relationships: 'assets/img/cat-relationships.jpg',
+    creativity: 'assets/img/cat-creativity.jpg',
+    adventure: 'assets/img/cat-adventure.jpg',
+    legacy: 'assets/img/cat-legacy.jpg',
+    other: 'assets/img/cat-legacy.jpg'
+};
+
+function getCategoryImage(cat) {
+    return CATEGORY_IMAGES[cat] || CATEGORY_IMAGES.legacy;
+}
 
 function renderVaultItems() {
     const container = document.getElementById('vault-grid');
@@ -880,6 +891,9 @@ function renderVaultItems() {
             : (currentLanguage === 'en' ? 'Start this plan' : 'Is plan ko shuru karo');
 
         card.innerHTML = `
+            <div class="record__media">
+                <img src="${getCategoryImage(item.category)}" alt="" loading="lazy" class="record__thumb">
+            </div>
             <div>
                 <h3 class="record__title">
                     <span class="record__mark cat-${item.category}"><i data-lucide="${VAULT_MARKS[item.category] || 'star'}" class="icon"></i></span>
@@ -1025,12 +1039,15 @@ function renderBlueprints() {
 
         card.innerHTML = `
             <div class="plan__head">
-                <div>
-                    <h3 class="plan__title">${displayTitle}</h3>
-                    <p class="plan__sub">
-                        <span class="cat cat-${bp.category}">${getCategoryLabel(bp.category)}</span>
-                        <span>${createdLabel} ${bp.createdAt}</span>
-                    </p>
+                <div class="plan__identity">
+                    <img src="${getCategoryImage(bp.category)}" alt="" loading="lazy" class="plan__thumb">
+                    <div>
+                        <h3 class="plan__title">${displayTitle}</h3>
+                        <p class="plan__sub">
+                            <span class="cat cat-${bp.category}">${getCategoryLabel(bp.category)}</span>
+                            <span>${createdLabel} ${bp.createdAt}</span>
+                        </p>
+                    </div>
                 </div>
 
                 <div class="plan__figures">
@@ -1497,12 +1514,15 @@ function renderContractsList() {
         card.className = 'sealed__item';
 
         card.innerHTML = `
-            <p class="sealed__meta">
-                <span>Target ${c.targetDate}</span>
-                <span>Sealed ${c.sealedAt}</span>
-            </p>
-            <p class="sealed__promise">${c.promise}</p>
-            <p class="sealed__message">${c.message}</p>
+            <img src="assets/img/contract-seal.jpg" alt="" loading="lazy" class="sealed__seal">
+            <div>
+                <p class="sealed__meta">
+                    <span>Target ${c.targetDate}</span>
+                    <span>Sealed ${c.sealedAt}</span>
+                </p>
+                <p class="sealed__promise">${c.promise}</p>
+                <p class="sealed__message">${c.message}</p>
+            </div>
         `;
 
         container.appendChild(card);

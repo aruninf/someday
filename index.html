@@ -18,12 +18,14 @@
     <meta property="og:url" content="https://aruninf.github.io/someday/">
     <meta property="og:title" content="Someday, your life in weeks">
     <meta property="og:description" content="See your whole life as 52 squares a year, then take the first 15-minute step today.">
+    <meta property="og:image" content="https://aruninf.github.io/someday/assets/img/banner-hero.jpg">
 
     <!-- Twitter -->
     <meta property="twitter:card" content="summary_large_image">
     <meta property="twitter:url" content="https://aruninf.github.io/someday/">
     <meta property="twitter:title" content="Someday, your life in weeks">
     <meta property="twitter:description" content="See your whole life as 52 squares a year, then take the first 15-minute step today.">
+    <meta property="twitter:image" content="https://aruninf.github.io/someday/assets/img/banner-hero.jpg">
 
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -129,11 +131,13 @@
 
         <!-- ================= TAB 1: LIFE IN WEEKS ================= -->
         <section id="tab-reality" class="tab-content active">
-            <div class="screen-head">
-                <h2>
-                    <span data-i18n="hero_title">Aapka Kitna Time Baaki Hai?</span>
+            <div class="hero-banner">
+                <div class="screen-head">
+                    <h2>
+                        <span data-i18n="hero_title">Aapka Kitna Time Baaki Hai?</span>
                     </h2>
-                <p class="lead" data-i18n="hero_desc">Hum sab sochte hain ki hamare paas bohot time hai, isliye hum apne sweet dreams “Ek Din Karenge” par chor dete hain. Jab aap apni full life ko weeks me dekhte hain, tab samajh aata hai ki har ek week kitna important hai!</p>
+                    <p class="lead" data-i18n="hero_desc">Hum sab sochte hain ki hamare paas bohot time hai, isliye hum apne sweet dreams “Ek Din Karenge” par chor dete hain. Jab aap apni full life ko weeks me dekhte hain, tab samajh aata hai ki har ek week kitna important hai!</p>
+                </div>
             </div>
 
             <div class="readout">
@@ -251,15 +255,17 @@
 
         <!-- ================= TAB 2: THE SOMEDAY VAULT ================= -->
         <section id="tab-vault" class="tab-content">
-            <div class="screen-head screen-head--split">
-                <div>
-                    <h2 data-i18n="vault_title">Wo Dreams Jo Hum “Bas Sochte Hain, Par Karte Nahi”</h2>
-                    <p class="lead" data-i18n="vault_desc">Curated dreams jo log hamesha postpone karte hain. Koi ek select karo aur ABHI START KARO!</p>
+            <div class="hero-banner hero-banner--vault">
+                <div class="screen-head screen-head--split">
+                    <div>
+                        <h2 data-i18n="vault_title">Wo Dreams Jo Hum “Bas Sochte Hain, Par Karte Nahi”</h2>
+                        <p class="lead" data-i18n="vault_desc">Curated dreams jo log hamesha postpone karte hain. Koi ek select karo aur ABHI START KARO!</p>
+                    </div>
+                    <button type="button" onclick="openCustomModal()" class="btn">
+                        <i data-lucide="plus" class="icon"></i>
+                        <span data-i18n="vault_btn_custom">Apna Personal Dream Add Karo</span>
+                    </button>
                 </div>
-                <button type="button" onclick="openCustomModal()" class="btn btn--line">
-                    <i data-lucide="plus" class="icon"></i>
-                    <span data-i18n="vault_btn_custom">Apna Personal Dream Add Karo</span>
-                </button>
             </div>
 
             <div class="filters" role="group" aria-label="Dream categories">
@@ -365,6 +371,7 @@
 
             <div class="split">
                 <div class="well">
+                    <div class="well__banner well__banner--targets" aria-hidden="true"></div>
                     <div class="well__head">
                         <h3>
                             <span data-lucide="calendar" class="icon"></span>
@@ -414,6 +421,7 @@
                 </div>
 
                 <div class="well">
+                    <div class="well__banner well__banner--wins" aria-hidden="true"></div>
                     <div class="well__head">
                         <h3>
                             <span data-lucide="award" class="icon"></span>
@@ -467,9 +475,12 @@
         <!-- ================= TAB 6: FUTURE SELF CONTRACT ================= -->
         <section id="tab-contract" class="tab-content">
             <div class="contract">
-                <div class="screen-head">
-                    <h2 data-i18n="contract_title">Apne Future Self Se Ek Contract (Promise)</h2>
-                    <p class="lead" data-i18n="contract_desc">Apne future self ko aaj ek written letter send karo. Jo baatein hum paper par likhte hain, unhe poora karne ke chances badh jaate hain.</p>
+                <div class="contract__head">
+                    <div class="screen-head">
+                        <h2 data-i18n="contract_title">Apne Future Self Se Ek Contract (Promise)</h2>
+                        <p class="lead" data-i18n="contract_desc">Apne future self ko aaj ek written letter send karo. Jo baatein hum paper par likhte hain, unhe poora karne ke chances badh jaate hain.</p>
+                    </div>
+                    <img src="assets/img/contract-seal.jpg" alt="" class="contract__seal" loading="lazy">
                 </div>
 
                 <div class="contract__form">
