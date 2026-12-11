@@ -776,13 +776,16 @@ function adoptVaultItem(id) {
     const item = CURATED_VAULT.find(v => v.id === id);
     if (!item) return;
 
+    const title = item.title.en;
+    if (activeBlueprints.some(b => b.vaultId === item.id || b.title === title)) return;
+
     const newBlueprint = {
         id: 'bp-' + Date.now(),
-        vaultId: item.id, // Reference to original vault item for translations!
-        title: item.title.hi,
+        vaultId: item.id,
+        title: title,
         category: item.category,
-        timeframe: item.timeframe.hi,
-        steps: item.steps.hi.map((s, idx) => ({
+        timeframe: item.timeframe.en,
+        steps: item.steps.en.map((s, idx) => ({
             id: idx,
             title: s,
             completed: false,
@@ -864,7 +867,7 @@ function renderBlueprints() {
                         <p class="step__label">${stepTitle}</p>
                     </div>
                     ${step.isFirstStep && !step.completed ? `
-                        <button type="button" onclick="event.stopPropagation(); launchSprintForStep('${bp.title}', '${step.title}')" class="btn btn--line">
+                        <button type="button" onclick="event.stopPropagation(); launchSprintForStepById('${bp.id}', ${idx})" class="btn btn--line">
                             <i data-lucide="zap" class="icon"></i>Sprint
                         </button>
                     ` : ''}
@@ -1030,6 +1033,18 @@ function updateSprintSelect() {
             select.appendChild(opt);
         }
     });
+}
+
+function launchSprintForStepById(bpId, stepIdx) {
+    const bp = activeBlueprints.find(b => b.id === bpId);
+    if (!bp) return;
+    const vaultItem = CURATED_VAULT.find(v => v.id === bp.vaultId);
+    const bpTitle = vaultItem ? vaultItem.title.en : bp.title;
+    const stepObj = bp.steps[stepIdx];
+    const stepTitle = vaultItem && vaultItem.steps && vaultItem.steps.en
+        ? (vaultItem.steps.en[stepIdx] || (stepObj && stepObj.title) || '')
+        : ((stepObj && stepObj.title) || '');
+    launchSprintForStep(bpTitle, stepTitle);
 }
 
 function launchSprintForStep(bpTitle, stepTitle) {
@@ -1500,9 +1515,11 @@ function playSuccessChime() {
             Tone.start();
             const synth = new Tone.Synth().toDestination();
             synth.volume.value = -10;
-            synth.triggerAttackRelease("C5", "8n");
-            setTimeout(() => synth.triggerAttackRelease("E5", "8n"), 100);
-            setTimeout(() => synth.triggerAttackRelease("G5", "8n"), 200);
+            const now = Tone.now() + 0.01;
+            synth.triggerAttackRelease("C5", "8n", now);
+            synth.triggerAttackRelease("E5", "8n", now + 0.1);
+            synth.triggerAttackRelease("G5", "8n", now + 0.2);
+            setTimeout(() => { try { synth.dispose(); } catch(e) {} }, 1000);
         }
     } catch(e) {}
 }
@@ -1521,7 +1538,7 @@ function playSprintFinishChime() {
 window.switchTab = switchTab;
 window.updateLifeGrid = updateLifeGrid;
 window.renderVaultItems = renderVaultItems;
-window.getCategoryBadge = getCategoryBadge;
+window.getCategoryLabel = getCategoryLabel;
 window.filterVault = filterVault;
 window.adoptVaultItem = adoptVaultItem;
 window.renderBlueprints = renderBlueprints;
@@ -1536,6 +1553,7 @@ window.resetSprintTimer = resetSprintTimer;
 window.updateSprintTimerDisplay = updateSprintTimerDisplay;
 window.updateSprintSelect = updateSprintSelect;
 window.launchSprintForStep = launchSprintForStep;
+window.launchSprintForStepById = launchSprintForStepById;
 window.renderWeeklyTargets = renderWeeklyTargets;
 window.handleWeeklyTargetSubmit = handleWeeklyTargetSubmit;
 window.completeWeeklyTarget = completeWeeklyTarget;
