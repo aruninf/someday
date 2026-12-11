@@ -239,9 +239,10 @@ const TRANSLATIONS = {
 let currentLanguage = 'en';
 
 function setLanguage() {
-    currentLanguage = 'en';
-    localStorage.setItem(STORAGE_KEYS.lang, 'en');
-    
+    const lang = 'en';
+    currentLanguage = lang;
+    localStorage.setItem(STORAGE_KEYS.lang, lang);
+
     // Update data-i18n items
     document.querySelectorAll('[data-i18n]').forEach(el => {
         const key = el.getAttribute('data-i18n');
@@ -256,17 +257,6 @@ function setLanguage() {
         if (TRANSLATIONS[key]) {
             el.placeholder = TRANSLATIONS[key][lang] || TRANSLATIONS[key]['en'];
         }
-    });
-
-    // Update active tab text in page header selector
-    document.querySelectorAll('.lang-toggle-btn').forEach(btn => {
-        const btnLang = btn.getAttribute('onclick').match(/'([^']+)'/)[1];
-        btn.classList.toggle('is-active', btnLang === lang);
-    });
-
-    document.querySelectorAll('.mob-lang-toggle-btn').forEach(btn => {
-        const btnLang = btn.getAttribute('onclick').match(/'([^']+)'/)[1];
-        btn.classList.toggle('is-active', btnLang === lang);
     });
 
     // Refresh dynamic widgets
